@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/auzzybuilds/portscope/internal/scan"
+	"github.com/verkstaddev/portscope/internal/scan"
 )
 
 func sample() *scan.ScanResult {

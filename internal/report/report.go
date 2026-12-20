@@ -7,7 +7,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/auzzybuilds/portscope/internal/scan"
+	"github.com/verkstaddev/portscope/internal/scan"
 )
 
 // Version is the portscope release shown in text reports.

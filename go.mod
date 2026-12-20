@@ -1,3 +1,3 @@
-module github.com/auzzybuilds/portscope
+module github.com/verkstaddev/portscope
 
 go 1.23

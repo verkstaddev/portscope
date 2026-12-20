@@ -12,8 +12,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/auzzybuilds/portscope/internal/report"
-	"github.com/auzzybuilds/portscope/internal/scan"
+	"github.com/verkstaddev/portscope/internal/report"
+	"github.com/verkstaddev/portscope/internal/scan"
 )
 
 const version = "0.1.0"
